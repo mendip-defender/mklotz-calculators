@@ -58,11 +58,13 @@ def page(c):
 
 
 def notes(c):
-    """Marv's notes: from the page already there, or from a freshly converted .notes.md file."""
+    """The author's notes: from the page already there, or from a freshly converted .notes.md file, which may start with its own credit."""
     new, old = c.folder / f"{c.name}.notes.md", c.folder / f"{c.name}.md"
     if new.exists():
         t = new.read_text(encoding="utf-8").strip()
         new.unlink()
+        if t.startswith("*By ") or c.group == "submitted_software":
+            return NOTES + "\n\n" + t
         return NOTES + "\n\n*By Marv Klotz, for the DOS program. Some prompts and file names differ here.*\n\n" + t
     if old.exists():
         t = old.read_text(encoding="utf-8")

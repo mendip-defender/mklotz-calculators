@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="300.8,325.8 199.1,212.1 369.7,59.5 471.5,173.3" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polyline points="227.2,289.3 437.7,101.1" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="12,3,3,3"/>
+<polygon points="168.5,364 392.4,364 392.4,325.8 168.5,325.8" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="249.9,268.9 249.9,40" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="302.1,222.3 300.4,220.5 298.7,218.8 296.9,217.1 295.1,215.5 293.2,213.9 291.2,212.4 289.2,211 287.2,209.7 285.1,208.4 282.9,207.2 280.7,206.1 278.5,205 276.2,204.1 274,203.2 271.6,202.4 269.3,201.7 266.9,201 264.5,200.5 262.1,200 259.7,199.6 257.3,199.3 254.8,199.1 252.4,199 249.9,198.9" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="249.9,198.9 257.4,201.7 257.5,196.5" fill="#1b64be"/>
+<polygon points="302.1,222.3 298.9,215 295.1,218.5" fill="#1b64be"/>
+<text x="286.9" y="190.4" font-size="12" fill="#1b64be" text-anchor="middle">48.20°</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Cutter, seen from the side</text>
+<text x="320" y="392.3" font-size="11" fill="#66727f" text-anchor="middle">The lowest edge of the cutter makes the groove</text>
+</svg>

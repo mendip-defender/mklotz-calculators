@@ -50,6 +50,7 @@ class Drawing:
 
     # ---- geometry (world units) -------------------------------------------
     def line(self, x1, y1, x2, y2, color=INK, width=1.6, dash=None, arrow=""):
+        """arrow: "", first, last or both."""
         self.ops.append(("line", [(x1, y1), (x2, y2)], color, width, dash, arrow))
 
     def path(self, pts, color=INK, width=1.6, dash=None, arrow=""):

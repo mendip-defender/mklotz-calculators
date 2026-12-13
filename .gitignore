@@ -1,4 +1,4 @@
-# Built by tools/build_exe.py, and published under Releases. Marv's own .EXE files in archived_utilities are kept.
+# Built by tools/build_exe.py, and published under Releases. The original .EXE files in archived_utilities are kept.
 /*.exe
 # Python leftovers
 __pycache__/

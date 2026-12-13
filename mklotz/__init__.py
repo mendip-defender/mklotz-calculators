@@ -1,4 +1,4 @@
-"""Shared framework for the Python versions of Marv Klotz's shop calculators."""
+"""Shared framework for the Python versions of the calculators on Marv Klotz's website."""
 import math
 
 from .util import *                                             # noqa: F401,F403

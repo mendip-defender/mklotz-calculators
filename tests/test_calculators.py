@@ -1,7 +1,7 @@
 """Checks for the calculators.    python tests/test_calculators.py
 
-original_answers.json holds numbers printed by Marv Klotz's own C programs, compiled and run with the inputs
-shown. Each one has to appear in what the Python version prints for the same inputs.
+original_answers.json holds numbers printed by the original programs, compiled and run with the inputs shown,
+and a few examples from their authors' notes. Each one has to appear in what the Python version prints for the same inputs.
 """
 import bisect
 import itertools
@@ -17,7 +17,8 @@ sys.path.insert(0, str(HERE.parent))
 from mklotz import discover  # noqa: E402
 from mklotz.drawing import to_svg  # noqa: E402
 
-CALCS = {c.name: c for g, _ in discover.GROUPS for c in discover.calculators(g)}
+EVERY = [c for g, _ in discover.GROUPS for c in discover.calculators(g)]
+CALCS = {c.name: c for c in EVERY}
 NUMBER = re.compile(r"\d+\.?\d*(?:[eE][-+]?\d+)?")
 
 
@@ -42,6 +43,9 @@ class Calculators(unittest.TestCase):
                     i = bisect.bisect_left(have, x - tol)
                     self.assertTrue(i < len(have) and have[i] <= x + tol, f"the original printed {s}")
 
+    def test_names_are_not_shared(self):
+        self.assertEqual(len(CALCS), len(EVERY))
+
     def test_every_choice_gives_an_answer_and_a_drawing(self):
         for c in CALCS.values():
             c.resolve({})
@@ -54,6 +58,7 @@ class Calculators(unittest.TestCase):
                     out = c.compute(v)
                     self.assertTrue(out.as_text().strip())
                     for g in c.drawings(v, out):
+                        self.assertTrue({o[5] for o in getattr(g, "ops", []) if o[0] == "line"} <= {"", "first", "last", "both"})
                         self.assertIn("<svg", to_svg(g))
 
     def test_every_calculator_has_its_page(self):

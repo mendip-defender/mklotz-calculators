@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polyline points="38.5,356 616,356" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="31.5" y="359.8" font-size="11" fill="#66727f" text-anchor="end">200</text>
+<polyline points="38.5,314.6 616,314.6" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="31.5" y="318.4" font-size="11" fill="#66727f" text-anchor="end">225</text>
+<polyline points="38.5,273.1 616,273.1" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="31.5" y="276.9" font-size="11" fill="#66727f" text-anchor="end">250</text>
+<polyline points="38.5,231.7 616,231.7" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="31.5" y="235.5" font-size="11" fill="#66727f" text-anchor="end">275</text>
+<polyline points="38.5,190.3 616,190.3" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="31.5" y="194.1" font-size="11" fill="#66727f" text-anchor="end">300</text>
+<polyline points="38.5,148.9 616,148.9" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="31.5" y="152.7" font-size="11" fill="#66727f" text-anchor="end">325</text>
+<polyline points="38.5,107.4 616,107.4" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="31.5" y="111.2" font-size="11" fill="#66727f" text-anchor="end">350</text>
+<polyline points="38.5,66 616,66" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="31.5" y="69.8" font-size="11" fill="#66727f" text-anchor="end">375</text>
+<polyline points="38.5,356 38.5,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="38.5" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">0</text>
+<polyline points="134.7,356 134.7,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="134.7" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">25</text>
+<polyline points="231,356 231,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="231" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">50</text>
+<polyline points="327.2,356 327.2,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="327.2" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">75</text>
+<polyline points="423.5,356 423.5,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="423.5" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">100</text>
+<polyline points="519.7,356 519.7,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="519.7" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">125</text>
+<polyline points="616,356 616,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="616" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">150</text>
+<polyline points="38.5,336.1 43.3,329.1 48.1,322.6 52.9,316.5 57.7,310.7 62.5,305.2 67.4,300 72.2,295 77,290.3 81.8,285.7 86.6,281.3 91.4,277.1 96.2,273 101,269.1 105.9,265.3 110.7,261.7 115.5,258.1 120.3,254.7 125.1,251.3 129.9,248.1 134.7,244.9 139.5,241.8 144.4,238.8 149.2,235.9 154,233 158.8,230.2 163.6,227.5 168.4,224.8 173.2,222.2 178,219.6 182.9,217.1 187.7,214.6 192.5,212.2 197.3,209.8 202.1,207.5 206.9,205.2 211.7,203 216.5,200.8 221.4,198.6 226.2,196.4 231,194.3 235.8,192.3 240.6,190.2 245.4,188.2 250.2,186.3 255.1,184.3 259.9,182.4 264.7,180.5 269.5,178.7 274.3,176.8 279.1,175 283.9,173.2 288.7,171.4 293.6,169.7 298.4,168 303.2,166.3 308,164.6 312.8,163 317.6,161.3 322.4,159.7 327.2,158.1 332.1,156.5 336.9,154.9 341.7,153.4 346.5,151.9 351.3,150.4 356.1,148.9 360.9,147.4 365.7,145.9 370.6,144.5 375.4,143 380.2,141.6 385,140.2 389.8,138.8 394.6,137.4 399.4,136.1 404.2,134.7 409.1,133.4 413.9,132 418.7,130.7 423.5,129.4 428.3,128.1 433.1,126.8 437.9,125.6 442.7,124.3 447.6,123 452.4,121.8 457.2,120.6 462,119.4 466.8,118.1 471.6,116.9 476.4,115.8 481.2,114.6 486.1,113.4 490.9,112.2 495.7,111.1 500.5,109.9 505.3,108.8 510.1,107.7 514.9,106.6 519.7,105.5 524.6,104.4 529.4,103.3 534.2,102.2 539,101.1 543.8,100 548.6,99 553.4,97.9 558.2,96.9 563.1,95.8 567.9,94.8 572.7,93.7 577.5,92.7 582.3,91.7 587.1,90.7 591.9,89.7 596.7,88.7 601.6,87.7 606.4,86.7 611.2,85.8 616,84.8" fill="none" stroke="#257de0" stroke-width="2"/>
+<ellipse cx="269.5" cy="178.7" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Boiling point of water</text>
+<polyline points="38.5,38 56.5,38" fill="none" stroke="#257de0" stroke-width="3"/>
+<text x="62.5" y="41.8" font-size="11" fill="#1f2933" text-anchor="start">water boils</text>
+<polyline points="146.2,38 164.2,38" fill="none" stroke="#f47230" stroke-width="3"/>
+<text x="170.2" y="41.8" font-size="11" fill="#1f2933" text-anchor="start">your boiler</text>
+<text x="38.5" y="59.8" font-size="11" fill="#66727f" text-anchor="start">Temperature (°F)</text>
+<text x="327.2" y="391.8" font-size="11" fill="#66727f" text-anchor="middle">Gauge pressure (psi)</text>
+</svg>

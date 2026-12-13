@@ -18,9 +18,11 @@ APP = "Marv Klotz's Workshop Calculators"
 LINE, RED, BLUE, PALE = "#d5dbe1", "#b42318", "#1b64be", "#f5f7f9"
 MOST_ROWS = 3000                                                     # longest table shown in the window
 
-ABOUT = """These 134 calculators are Python versions of the DOS programs that Marvin W. Klotz wrote for home machinists and gave away for many years.
+ABOUT = """These 153 calculators are Python versions of the programs on Marvin W. Klotz's website for home machinists. Marv wrote most of them and gave them away for many years.
 
-The programs, and the notes shown under Help, are Marv's work. Their collection was preserved by Andy Goulden at github.com/andygoulden/mklotzpy, with Marv's permission to convert and share it.
+The ones on the Submitted tab were sent to Marv by other people. Each one's Help page names its author and any conditions. Two of them, boltload and platedev, are for non-commercial use only.
+
+Marv's programs, and the notes shown under Help, are Marv's work. Their collection was preserved by Andy Goulden at github.com/andygoulden/mklotzpy, with Marv's permission to convert and share it.
 
 A few calculations differ from the originals where those had mistakes. The README file lists them.
 

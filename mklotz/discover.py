@@ -1,10 +1,11 @@
-"""Finds the calculators and reference pages in the three group folders."""
+"""Finds the calculators and reference pages in the group folders."""
 import importlib.util
 import pathlib
 import sys
 
 ROOT = pathlib.Path(getattr(sys, "_MEIPASS", pathlib.Path(__file__).resolve().parent.parent))
-GROUPS = [("home_shop_software", "Home shop"), ("mathematical_software", "Mathematical"), ("miscellaneous_software", "Miscellaneous")]
+GROUPS = [("home_shop_software", "Home shop"), ("mathematical_software", "Mathematical"), ("miscellaneous_software", "Miscellaneous"),
+          ("submitted_software", "Submitted")]
 
 
 class Page:
@@ -20,7 +21,7 @@ class Page:
 def load(path):
     """The Calculator described by one .py file."""
     path = pathlib.Path(path)
-    name = f"mklotz_{path.parent.name}_{path.stem}"
+    name = f"mklotz_{path.parent.parent.name}_{path.parent.name}_{path.stem}"
     if name not in sys.modules:
         spec = importlib.util.spec_from_file_location(name, path)
         mod = importlib.util.module_from_spec(spec)

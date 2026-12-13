@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polyline points="243.9,386 243.9,386 320,279.4 396.1,51.1" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="243.9,386 243.9,386 244,385.9 244.2,385.5 244.6,385 245.2,384.1 245.9,383.1 246.8,381.9 247.9,380.4 249,378.8 250.3,377 251.7,375 253.3,372.9 254.9,370.6 307.9,296.3 309.7,293.7 311.5,291 313.3,288.1 315.1,285.1 316.8,282 318.5,278.8 320.1,275.6 321.6,272.4 323,269.2 324.2,266.1 325.4,263.1 326.4,260.2 396.1,51.1" fill="none" stroke="#1b64be" stroke-width="5"/>
+<ellipse cx="243.9" cy="386" rx="3" ry="3" fill="#1f2933" stroke="#ffffff" stroke-width="1.5"/>
+<text x="253.9" y="380.1" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">1,2</text>
+<ellipse cx="320" cy="279.4" rx="3" ry="3" fill="#1f2933" stroke="#ffffff" stroke-width="1.5"/>
+<text x="330" y="273.6" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">3</text>
+<ellipse cx="396.1" cy="51.1" rx="3" ry="3" fill="#1f2933" stroke="#ffffff" stroke-width="1.5"/>
+<text x="406.1" y="45.2" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">4</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Above: X, Z</text>
+</svg>

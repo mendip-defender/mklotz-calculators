@@ -173,3 +173,33 @@ Every calculator and reference page, by group. Each has its own page with a diag
 | [sun](miscellaneous_software/sun/sun.md) | **Sun position and sundials.** Sun's position, sunrise and sunset, seasons and sundial corrections. |
 | [temp](miscellaneous_software/temp/temp.md) | **Temperature conversion.** Celsius, Fahrenheit, Kelvin, Rankine and Réaumur. |
 | [unit](miscellaneous_software/unit/unit.md) | **Unit conversion.** Convert between 240 units of length, force, pressure, energy and more. |
+
+## Submitted
+
+| | |
+| --- | --- |
+| [boilers](submitted_software/boilers/boilers.md) | **Model locomotive boiler.** Suggested sizes for a model locomotive boiler. By Gene Rutkowski. |
+| [boltload](submitted_software/boltload/boltload.md) | **Loads in a group of bolts.** How an off-centre load is shared between bolts. After Richard Williams. |
+| [changejs](submitted_software/changejs/changejs.md) | **Change wheels, metric lathe.** Wheels for metric or imperial threads on a metric lathe. After Jaring Siemensma. |
+| [csk](submitted_software/csk/csk.md) | **Countersink depth.** Depth to feed a countersink for a wanted diameter. By Battle Vaughan. |
+| [cutter](submitted_software/cutter/cutter.md) | **Gear cutters from two pins.** Sizes for making gear cutters with a two-pin tool. By Joe Smit. |
+| [ee](submitted_software/ee/ee.md) | **Expression evaluator.** Type sums with functions and stored values. By Mark Morley. |
+| [gearing](submitted_software/gearing/gearing.md) | **Vehicle gearing.** Road speed, rpm, axle ratio, tyres and overdrive. After Marv Windecker. |
+| [keyway](submitted_software/keyway/keyway.md) | **Keyway and keyseat depths.** Depths of cut in shaft and hub for a key. By Battle Vaughan. |
+| [mathex](submitted_software/math/mathex.md) | **Formulas and equations.** Work out a formula, tabulate it or solve an equation. By Dale Holt. |
+| [ohm](submitted_software/ohm/ohm.md) | **Ohm's law.** Voltage, current, resistance and power from any two of them. By Battle Vaughan. |
+| [pipecon](submitted_software/pipecon/pipecon.md) | **Pipe bending.** Turn corner coordinates into bending instructions, or back. After Martin Connelly. |
+| [platedev](submitted_software/plate/platedev.md) | **Flat shape of a curved plate.** Develop a plate that bends one way, such as a boat's side. After Richard Williams. |
+| [radius](submitted_software/radius/radius.md) | **Odd radius with an end mill.** Tilt an end mill to cut a groove of larger radius. Method by Steve Steven. |
+| [spring](submitted_software/spring/spring.md) | **Coil and leaf springs.** Design a compression or leaf spring. By Gene Rutkowski. |
+| [springk](submitted_software/springk/springk.md) | **Spring stiffness.** Stiffness of a coil spring from its size. Formula by Dave Baker. |
+| [steamhp](submitted_software/steamhp/steamhp.md) | **Steam engine power.** Rough horsepower of a steam engine. After a program by Don Nichols. |
+| [steamt](submitted_software/steamt/steamt.md) | **Boiler water temperature.** How hot the water is in a boiler at a given pressure. |
+| [taper](submitted_software/taper/taper.md) | **Cylindrical tapers.** Diameters, length, taper and angle of a taper from any three. By Battle Vaughan. |
+| [units](submitted_software/units/units.md) | **Units, the big list.** Convert between over 2,000 units, and sums that mix them. After GNU units. |
+
+### Submitted reference pages
+
+| | |
+| --- | --- |
+| [gcode](submitted_software/gcode/gcode.md) | **G-code writer.** Oliver Smit's Windows program for writing G-code. Only the original is kept, as there was no source code to work from. |

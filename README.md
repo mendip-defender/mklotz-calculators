@@ -1,6 +1,6 @@
 # Marv Klotz's workshop calculators
 
-Python versions of the 134 DOS calculators that Marvin W. Klotz wrote for home machinists, with a Windows program that puts them all in one window. The originals are here too, in [archived_utilities](archived_utilities).
+Python versions of the calculators on Marvin W. Klotz's website for home machinists, with a Windows program that puts them all in one window. Marv wrote 134 of them, and 19 were sent in by other people. The originals are here too, in [archived_utilities](archived_utilities).
 
 [index.md](index.md) lists every calculator, with a link to its page.
 
@@ -22,13 +22,13 @@ The exe is not signed, so Windows may show a "Windows protected your PC" message
 
 | | |
 | --- | --- |
-| `home_shop_software`, `mathematical_software`, `miscellaneous_software` | One folder per calculator, as in the original collection: the `.py` program, its `.DAT` data, a `.md` page with the notes, and pictures |
+| `home_shop_software`, `mathematical_software`, `miscellaneous_software`, `submitted_software` | One folder per calculator, as in the original collection: the `.py` program, its `.DAT` data, a `.md` page with the notes, and pictures |
 | `mklotz` | Code the calculators share: inputs and results, drawings, the window |
 | `tests` | `python tests/test_calculators.py` |
-| `archived_utilities` | Marv's original DOS programs, C source and notes, unchanged |
+| `archived_utilities` | The original DOS and Windows programs, source and notes |
 | `tools` | `build_exe.py` makes the exe, `make_docs.py` refreshes the pages and diagrams, `make_icon.py` draws the icon |
 
-Each page keeps Marv's own text under "Original notes". Where there was no text file, the page was written from the program itself. Two folders in the home shop group, `data` and `hints`, hold reference pages only.
+Each page keeps the author's own text under "Original notes". Where there was no text file, the page was written from the program itself. Two folders in the home shop group, `data` and `hints`, hold reference pages only. So does `gcode` in the submitted group.
 
 The calculators use each `.DAT` file as their starting data. In the window, you can edit the data, open a file of your own, or save your version.
 
@@ -37,15 +37,43 @@ The Windows program is not kept in the repository itself. To build it, for examp
     python -m pip install pyinstaller
     python tools/build_exe.py
 
-## Marv's originals
+## The originals
 
-Marv gave these programs away on his website, myvirtualnetwork.com/mklotz, which no longer shows them. The Wayback Machine has [a copy of the site from January 2024](https://web.archive.org/web/20240116135236/http://myvirtualnetwork.com/mklotz/), including programs that other people sent to Marv, which are not in this collection. The copies in [archived_utilities](archived_utilities) were collected by Andy Goulden while the site was up, except `helix`, which came from the Wayback Machine in December 2026. [archive_index.md](archived_utilities/archive_index.md) has Marv's own description of each one.
+Marv gave these programs away on his website, myvirtualnetwork.com/mklotz, which no longer shows them. The Wayback Machine has [a copy of the site from January 2024](https://web.archive.org/web/20240116135236/http://myvirtualnetwork.com/mklotz/). The copies in [archived_utilities](archived_utilities) were collected by Andy Goulden while the site was up, except `helix` and the submitted programs, which came from the Wayback Machine in December 2026. [archive_index.md](archived_utilities/archive_index.md) has Marv's own description of each one.
 
-The `.EXE` files are DOS programs and will not run directly on a modern PC. To use them, install [DOSBox](https://www.dosbox.com/) and open one with it, for example `dosbox 3WIRE.EXE`. Each has its C source beside it, and most have a `.TXT` file of notes.
+Nearly all the `.EXE` files are DOS programs and will not run directly on a modern PC. To use them, install [DOSBox](https://www.dosbox.com/) and open one with it, for example `dosbox 3WIRE.EXE`. Marv's all have their C source beside them, and most have a `.TXT` file of notes.
+
+## Submitted programs
+
+People also sent Marv their own programs. Thank you to all of them:
+
+| Program | By | Conditions |
+| --- | --- | --- |
+| boilers, spring | Eugene "Gene" V. Rutkowski, Seattle, USA. Marv put spring into C | |
+| boltload, plate (`platedev` here) | Richard Williams, UK, copyright R.W.W. | **Non-commercial use only**, and not to be sold. Ask the author about commercial use |
+| changejs | Jaring M. Siemensma, the Netherlands, copyright 2005 | |
+| csk, keyway, ohm, taper | Battle Vaughan. Marv put them into C | |
+| cutter | Johan "Joe" Smit, South Africa | |
+| ee | Mark Morley, Victoria, Canada, copyright 1992 | Free to use with credit, and nobody may be charged for it |
+| gcode | Oliver Smit, South Africa | |
+| gearing | Marv Windecker, copyright 1997 | Freeware, with no warranty |
+| math (`mathex` here) | Dale Holt, Colorado, USA, copyright 1993 | |
+| pipecon | Martin Connelly, Lincoln, UK | |
+| radius | Method by Horace K. B. "Steve" Steven, Jr. Program by Marv | |
+| springk | Formula by Dave Baker, Puma Race Engines, UK. Program by Marv | |
+| steamhp | Don Nichols. Marv wrote this version | |
+| steamt | Marv, who listed it here | |
+| units | GNU units by Adrian Mariano, data copyright Free Software Foundation. Windows version by Przemek Klosowski | [GNU GPL](submitted_software/units/COPYING), version 2 or later |
+
+The authors could not be asked before their programs were added here. **If one of these is yours and you would like it changed or removed, please [open an issue](https://github.com/mendip-defender/mklotz-calculators/issues) and it will be done.**
+
+The Python versions are new programs, not changed copies, and the authors have not checked them. Three programs came without source code, so changejs, gearing and pipecon were written from their descriptions. gcode had no description to work from either, so only the original is here.
 
 ## How the answers were checked
 
-Marv's C programs were compiled and run with the same inputs as the Python versions, and the printed numbers were compared. `tests/original_answers.json` holds the results for 100 of the 134 calculators. The others, such as the interactive ones and those that print only whole numbers or text, were checked in other ways: side by side by eye, against known values, or against the examples in the notes. They have had less checking.
+The original C programs were compiled and run with the same inputs as the Python versions, and the printed numbers were compared. `tests/original_answers.json` holds the results for 113 of the 153 calculators. The others, such as the interactive ones and those that print only whole numbers or text, were checked in other ways: side by side by eye, against known values, or against the examples in the notes. They have had less checking.
+
+Among the submitted ones, boilers and cutter were compared with their BASIC source, and units with the examples in its manual. platedev, pipecon and changejs were checked on shapes and gear trains with known answers, because the originals could not be run.
 
 ## Where the answers differ from the originals
 
@@ -69,6 +97,18 @@ Mistakes put right:
 | polycone | The area of each face was half what it should be |
 | unit | Wrong values for the hand, pennyweight, neutron mass, square degree, light year, parsec, BTU and newton metre |
 | 234 | Solves every quartic. The original could give up on some |
+
+Among the submitted programs:
+
+| Calculator | Change |
+| --- | --- |
+| cutter | 13 teeth gave no answer, 10 was refused, and 12 used the sizes for 10 |
+| ee | `2^3^2` gave 8, and `1.5e3` was read as 1.5 |
+| spring | For a leaf spring, the prompt asked for half the length but the formulas need the whole span, which gave twice the safe load. Two labels were also swapped |
+| steamt | 0 °C is 273.15 K, as above |
+| units | `au` and `arabictradepound`, which slips in the data file had lost, work again |
+
+platedev takes a table of points instead of a DXF drawing, and boltload solves its equations directly instead of in steps.
 
 helix gives Marv's ring and adds a second one. Marv's ring is narrower than the finished flight, so the metal has to stretch across its width. The second is full width, with a wedge cut out.
 
@@ -98,4 +138,4 @@ If an answer looks wrong, please [open an issue](https://github.com/mendip-defen
 
 The Python versions, drawings and Windows program were made with the help of Claude, Anthropic's AI model.
 
-The code written for this project is under the [MIT licence](LICENSE). That licence does not cover Marv's own programs and notes, which Marv described as freeware and shared with the permission above.
+The code written for this project is under the [MIT licence](LICENSE). That licence does not cover Marv's own programs and notes, which Marv described as freeware and shared with the permission above. It does not cover the submitted programs either. They belong to their authors, under the conditions in [the table above](#submitted-programs), and the same conditions are kept for the Python versions of boltload, platedev and ee. The data file for units is under the GNU GPL.

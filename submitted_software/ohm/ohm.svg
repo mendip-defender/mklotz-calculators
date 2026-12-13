@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polyline points="64.8,346.6 64.8,79.4 599.3,79.4 599.3,159.6" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="599.3,266.4 599.3,346.6 64.8,346.6" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="64.8" cy="213" rx="50.8" ry="50.8" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="64.8" y="217.8" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="600">V</text>
+<polygon points="572.6,279.8 626,279.8 626,146.2 572.6,146.2" fill="#fbe3d4" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="251.9,79.4 358.8,79.4" fill="none" stroke="#1b64be" stroke-width="2"/>
+<polygon points="358.8,79.4 351.2,76.8 351.2,82" fill="#1b64be"/>
+<text x="131.6" y="217.1" font-size="12" fill="#1b64be" text-anchor="start">12 V</text>
+<text x="305.3" y="69.5" font-size="12" fill="#1b64be" text-anchor="middle">2 A</text>
+<text x="559.2" y="217.1" font-size="12" fill="#1b64be" text-anchor="end">6 Ω</text>
+<text x="332" y="364.8" font-size="12" fill="#1b64be" text-anchor="middle">24 W</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Circuit</text>
+</svg>

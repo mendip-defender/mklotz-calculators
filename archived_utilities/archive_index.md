@@ -1,6 +1,6 @@
 # Archived Utilities
 
-This directory contains all of the utilities hosted on http://myvirtualnetwork.com/mklotz/, not including user-submitted utilities.
+This directory contains all of the utilities hosted on http://myvirtualnetwork.com/mklotz/, including the ones that other people submitted.
 
 Below are the descriptions Marv put next to the utilities.
 
@@ -135,4 +135,33 @@ PHOTO.ZIP | 03/06/99 | Appends a copy of the current text screen to a file on th
 PSYCH.ZIP | 03/14/04 | No this isn't something to help with the voices you hear. It refers to a wet/dry bulb psychrometer used to measure relative humidity and dewpoint. This program provides the calculations needed to convert the measured temperature difference to the desired values. See also DEW.
 SUN.ZIP | 04/15/04 | Accurate computations of solar data - sunrise/set, local noon, equinoxes and solstices, altitude and azimuth, etc. as well as horizontal and vertical sundial angles and the equation of time. You'll need to adjust the lat/lon in the data file to your location on earth.
 TEMP.ZIP | 01/15/06 | Convert temperatures in any of the conventional systems of measurement (Centigrade, Fahrenheit, Kelvin, Rankine, Reaumur).
-UNIT.ZIP | 03/22/07 | Perform unit conversions. Most conventional units are built in but the program allows the user to compose truly exotic conversions (e.g. mph to femtofurlongs per megafortnight). An ASCII data file allows for the addition of user-defined units I've missed. 
+UNIT.ZIP | 03/22/07 | Perform unit conversions. Most conventional units are built in but the program allows the user to compose truly exotic conversions (e.g. mph to femtofurlongs per megafortnight). An ASCII data file allows for the addition of user-defined units I've missed.
+
+## Submitted Software
+
+Programs that other people sent to Marv, from the Wayback Machine's copy of the site. Each belongs to its author, who is named in the main [README](../README.md#submitted-programs) with any conditions.
+
+The files are as they were, with two exceptions. Home and work addresses, phone numbers and a home email address have been taken out of `ee/EE.C`, `ee/EE.TXT`, `math/MATH.C`, `radius/RADIUS.C` and `radius/RADIUS.TXT`. `units.exe` is left out, because its licence (the GNU GPL) asks for its source code to be passed on with it, and Marv's download did not have that.
+
+Name | Date added | Description
+:--- | :--- | :---
+BOILERS.ZIP | 11/18/00 | Gene Rutkowski has generously allowed me to add his model locomotive boiler design tool to the collection. Gene's program is in BASIC but that shouldn't be a problem.
+BOLTLOAD.ZIP | 03/17/03 | Another great submission by Richard Williams in the UK. This program is used to calculate the loads applied to individual bolts within a group of bolts when subject to a load applied to a rigid structure.
+CHANGEJS.ZIP | 08/15/05 | Jaring Siemensma, of the Netherlands, has written his own version of a program to calculate the change gears needed to cut a particular thread. While similar to my CHANGE program, his is a Windows program and displays a nice pictorial output. Folks with metric lathes may find this program more convenient to use although it does accommodate the cutting of Imperial threads.
+CSK.ZIP | 02/15/99 | B. Vaughan has written a neat tool for determining the drill/mill depth needed to obtain consistent and correct countersink diameters.
+CUTTER.ZIP | 01/25/02 | Johan (Joe) Smit of South Africa helped simplify the process of making cutters to make gears. He took the calculations from an article in "Model Engineers' Workshop" and incorporated them into a Visual Basic program.
+EE.ZIP | 11/17/98 | I do most of my computer work directly from the DOS command line. I often need to make a quick calculation and am too impatient to load the RPN calculator I built. I had long considered writing a command line Expression Evaluator so I could just type in something like EE 3+4*sin(37)/log(50) and get the answer immediately. Then I discovered that Mark Morley (of lovely Victoria in BC, Canada) had already written just what I needed. I made a few changes to tailor it to the way I think and am passing it along here. Technically, Mark did not submit this program to me but, after reading the included text file, I think you'll see that he has no reservations about disseminating it so long as he gets credit for his work. See also MATH.
+GCODE.ZIP | 03/30/02 | Oliver Smit, in South Africa, sent along his g-code writer. It's a Windows program, so a bit bigger than the other programs here but it seemed like something that would be very useful to many people. You specify the tool speeds, movements, etc. and it generates the correct g-codes, which can then be written to a file for export to the machine.
+GEARING.ZIP | 02/14/01 | Marv Windecker sent along a clever program for calculating variables associated with a gear driven vehicle. Enter any four of the following variables: axle ratio, engine rpm, vehicle speed, tire diameter, overdrive ratio. The program will then compute the unknown value.
+KEYWAY.ZIP | 01/12/03 | Another excellent B. Vaughan contribution to take all the pain out of calculating depths of cut for keyways and keyseats so they're correctly centered on the shaft-hub intersection line.
+MATH.ZIP | 01/22/04 | Dale Holt, of Colorado, sent along his command line mathematical expression evaluator. It includes the very handy ability to iteratively solve equations. Give it a try. See also EE.
+OHM.ZIP | 02/17/99 | I had intended to write an Ohm's law calculator for a while and B. Vaughan's contribution got me off the mark. You enter what you know and it calculates the unknown quantities. If the phase angle is known it will handle AC calculations.
+PIPECON.ZIP | 03/20/05 | Martin Connelly, in the UK, sent along his program to convert pipe shapes from 3 dimensional XYZ coordinates to YBC bend data and vice versa.
+PLATE.ZIP | 05/13/03 | This program, submitted by Richard Williams, enables one to develop flat plates from the 3 dimensional boundary lines of a plate with curvature in one direction only (the X direction) - i.e. plates that have been draped over formers. This type of plate occurs in multi-chine boats.
+RADIUS.ZIP | 01/16/04 | An old trick for cutting a shallow groove of non-standard radius is to use a standard size milling cutter with radius less than the groove radius tilted to an appropriate angle. The calculations can be tedious but Steve Horace has worked the problem and sent along several approaches that make this operation easy. I've coded the two most difficult into this useful program.
+SPRING.ZIP | 11/25/98 | My good friend, Gene Rutkowski, up in Seattle, wrote a spring design program while building his locomotive. I've converted it to C and am making it available here. See also MANDREL.
+SPRINGK.ZIP | 08/14/03 | Dave Baker, in the UK, has an interesting formula for computing the spring constant of a spring. He graciously allowed me to program it and put it up here.
+STEAMHP.ZIP | 05/18/02 | Don Nichols wrote a handy program to calculate the approximate horsepower produced by a steam engine. I rewrote his program to make the input more explicit. Don has reviewed the program and given his permission to publish it here.
+STEAMT.ZIP | 09/07/03 | The temperature at which water boils in a boiler is a function of the boiler pressure. This program takes all the thought out of using the Clausius-Clapeyron equation to calculate the boiling temperature as a function of the gage-indicated pressure.
+TAPER.ZIP | 03/15/03 | Another B. Vaughan gem that simplifies the calculations associated with cylindrical tapers. Like many of the calculators here, you enter what you know and it supplies the rest. See also MTAPER, FTAPER.
+UNITS.ZIP | 03/16/05 | Przemek Klosowski compiled a Windows version of the Linux units program for his Chesapeake Metalworking Society friends and passed it along to me as a possible alternative to my UNIT program.

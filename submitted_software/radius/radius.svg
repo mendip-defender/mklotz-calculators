@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="14,134.1 111.1,134.1 125.5,143.5 140.4,152.2 155.7,160.2 171.3,167.3 187.3,173.7 203.7,179.2 220.2,184 237,187.8 253.9,190.9 271,193 288.2,194.3 305.4,194.8 322.6,194.3 339.8,193 356.9,190.9 373.8,187.8 390.6,184 407.2,179.2 423.5,173.7 439.5,167.3 455.2,160.2 470.4,152.2 485.3,143.5 499.7,134.1 596.8,134.1 596.8,291.9 14,291.9" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="111.1,131.1 111.1,113.1" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="499.7,131.1 499.7,113.1" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="111.1,118.1 499.7,118.1" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="499.7,118.1 492.1,115.5 492.1,120.7" fill="#1b64be"/>
+<polygon points="111.1,118.1 118.7,120.7 118.7,115.5" fill="#1b64be"/>
+<rect x="283.3" y="110" width="44.3" height="16.2" fill="#ffffff"/>
+<text x="305.4" y="122.2" font-size="12" fill="#1b64be" text-anchor="middle">0.6403</text>
+<polyline points="599.8,134.1 617.8,134.1" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="599.8,194.8 617.8,194.8" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="612.8,134.1 612.8,194.8" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="612.8,194.8 615.4,187.2 610.2,187.2" fill="#1b64be"/>
+<polygon points="612.8,134.1 610.2,141.7 615.4,141.7" fill="#1b64be"/>
+<rect x="590.7" y="156.3" width="44.3" height="16.2" fill="#ffffff"/>
+<text x="612.8" y="168.6" font-size="12" fill="#1b64be" text-anchor="middle">0.1000</text>
+<text x="305.4" y="214.9" font-size="12" fill="#1b64be" text-anchor="middle">R 0.5625</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Groove, seen from the end</text>
+</svg>
