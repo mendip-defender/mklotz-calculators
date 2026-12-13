@@ -1,0 +1,40 @@
+One way to make an auger is to cut annular shaped (washer-shaped) pieces from
+flat stock, slit them along a radius, then stretch them out and weld them to a
+circular shaft. If the diameter of the finished auger is to be 'D', the od of
+the annulus must be larger than 'D' because the act of stretching the piece to
+form one turn of the 'screw' will cause the diameter of the annulus to
+'shrink'.  The same argument applies to the id of the annulus.  It must be
+larger than the diameter of the shaft.  The allowance needed for these effects
+depends on the 'pitch' of the auger.
+
+Think of it this way.  The outer circumference of the annulus must be equal to
+the distance measured along the edge of the flight as we move through one
+revolution.  This distance is longer than the circumference of the auger and
+the amount of length depends on the pitch of the auger.
+
+As an example, using the program defaults, we get:
+
+Outside diameter of finished helix [18] ?
+Inside diameter of finished helix [6] ?
+Pitch of finished helix [18] ?
+ 
+Outside diameter of flight pattern = 18.8899
+Inside diameter of flight pattern = 8.2963
+
+Here we want a finished auger that is 18 units in diameter.  (Any units can be
+used - just be consistent.  Answers will be in terms of whatever units were
+used for the inputs.)  It will be mounted on a 6 unit diameter shaft.  The
+pitch of the auger is 18 units - whatever the auger is moving will be moved 18
+units in one revolution of the shaft.
+
+Each flight will consist of a circular piece 18.8899 units in diameter with a
+8.2963 unit diameter hole in the middle.
+
+If you're building an auger, you should note that, once the annulus is deformed
+into the proper screw shape, it will not complete one full revolution of the
+shaft.  Keep this in mind when planning your layout.
+
+I must admit that I've never built an auger.  If you use this program, I'd
+appreciate some feedback (good or bad) on how well it worked in your
+application.  You can contact me at:  mklotz@alum.mit.edu
+

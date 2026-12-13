@@ -17,7 +17,7 @@ from mklotz.spec import Data                                        # noqa: E402
 
 NOTES = "## Original notes"
 # examples whose normal starting values depend on today's date
-GIVEN = {"doomsday": dict(d="7", m="12", y="1941"), "sun": dict(mode="noon", d="21", m="6", y="2026")}
+GIVEN = {"doomsday": dict(d="7", m="12", y="1941"), "sun": dict(mode="noon", d="21", m="6", y="2026", ut="12")}
 
 
 def cell(s):

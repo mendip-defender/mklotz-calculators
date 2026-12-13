@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<ellipse cx="320" cy="213" rx="173" ry="173" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="320" cy="213" rx="76" ry="76" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="320,137 320,40" fill="none" stroke="#c4511a" stroke-width="2"/>
+<polyline points="360,54.5 320,88.5" fill="none" stroke="#c4511a" stroke-width="1.1"/>
+<polygon points="320,88.5 327.4,85.6 324.1,81.6" fill="#c4511a"/>
+<text x="364" y="58.6" font-size="12" fill="#c4511a" text-anchor="start">slit</text>
+<polyline points="314,213 326,213" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="320,207 320,219" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="147,216 147,368" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="493,216 493,368" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="147,363 493,363" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="493,363 485.4,360.4 485.4,365.6" fill="#1b64be"/>
+<polygon points="147,363 154.6,365.6 154.6,360.4" fill="#1b64be"/>
+<rect x="287.8" y="354.9" width="64.5" height="16.2" fill="#ffffff"/>
+<text x="320" y="367.1" font-size="12" fill="#1b64be" text-anchor="middle">ø 18.8899</text>
+<polyline points="244,213 396,213" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="396,213 388.4,210.4 388.4,215.6" fill="#1b64be"/>
+<polygon points="244,213 251.6,215.6 251.6,210.4" fill="#1b64be"/>
+<rect x="291.1" y="204.9" width="57.8" height="16.2" fill="#ffffff"/>
+<text x="320" y="217.1" font-size="12" fill="#1b64be" text-anchor="middle">ø 8.2963</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Marv's ring</text>
+</svg>

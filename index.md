@@ -58,6 +58,7 @@ Every calculator and reference page, by group. Each has its own page with a diag
 | [gearfind](home_shop_software/gearfind/gearfind.md) | **Gears for a ratio - up to four pairs.** Search for gear trains of one to four pairs that give a ratio. |
 | [gearpa](home_shop_software/gearpa/gearpa.md) | **Gear pressure angle by measurement.** Tell 14.5° gears from 20° gears with a caliper across several teeth. |
 | [gearspur](home_shop_software/gearspur/gearspur.md) | **Spur gear from two dimensions.** Give any two of OD, teeth, pitch, module or pitch diameter to get the rest. |
+| [helix](home_shop_software/helix/helix.md) | **Auger flights.** Flat rings to cut, slit and stretch into the screw of an auger. |
 | [helixcf](home_shop_software/helixcf/helixcf.md) | **Helical gears (Chuck Fellows).** Blank size, lead and guide-template angle for shop-made helical gears. |
 | [horse](home_shop_software/horse/horse.md) | **Torque, speed and horsepower.** Find torque, rpm or horsepower from the other two. |
 | [knurl](home_shop_software/knurl/knurl.md) | **Knurling diameter.** Adjust the workpiece diameter so a knurl tracks perfectly. |

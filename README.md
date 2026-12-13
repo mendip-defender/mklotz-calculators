@@ -1,6 +1,6 @@
 # Marv Klotz's workshop calculators
 
-Python versions of the 133 DOS calculators that Marvin W. Klotz wrote for home machinists, with a Windows program that puts them all in one window. The originals are here too, in [archived_utilities](archived_utilities).
+Python versions of the 134 DOS calculators that Marvin W. Klotz wrote for home machinists, with a Windows program that puts them all in one window. The originals are here too, in [archived_utilities](archived_utilities).
 
 [index.md](index.md) lists every calculator, with a link to its page.
 
@@ -39,13 +39,13 @@ The Windows program is not kept in the repository itself. To build it, for examp
 
 ## Marv's originals
 
-Marv gave these programs away on his website, myvirtualnetwork.com/mklotz, which no longer shows them. The Wayback Machine has [a copy of the site from January 2024](https://web.archive.org/web/20240116135236/http://myvirtualnetwork.com/mklotz/), including programs that other people sent to Marv, which are not in this collection. The copies in [archived_utilities](archived_utilities) were collected by Andy Goulden while the site was up. [archive_index.md](archived_utilities/archive_index.md) has Marv's own description of each one.
+Marv gave these programs away on his website, myvirtualnetwork.com/mklotz, which no longer shows them. The Wayback Machine has [a copy of the site from January 2024](https://web.archive.org/web/20240116135236/http://myvirtualnetwork.com/mklotz/), including programs that other people sent to Marv, which are not in this collection. The copies in [archived_utilities](archived_utilities) were collected by Andy Goulden while the site was up, except `helix`, which came from the Wayback Machine in December 2026. [archive_index.md](archived_utilities/archive_index.md) has Marv's own description of each one.
 
 The `.EXE` files are DOS programs and will not run directly on a modern PC. To use them, install [DOSBox](https://www.dosbox.com/) and open one with it, for example `dosbox 3WIRE.EXE`. Each has its C source beside it, and most have a `.TXT` file of notes.
 
 ## How the answers were checked
 
-Marv's C programs were compiled and run with the same inputs as the Python versions, and the printed numbers were compared. `tests/original_answers.json` holds the results for 99 of the 133 calculators. The others, such as the interactive ones and those that print only whole numbers or text, were checked in other ways: side by side by eye, against known values, or against the examples in the notes. They have had less checking.
+Marv's C programs were compiled and run with the same inputs as the Python versions, and the printed numbers were compared. `tests/original_answers.json` holds the results for 100 of the 134 calculators. The others, such as the interactive ones and those that print only whole numbers or text, were checked in other ways: side by side by eye, against known values, or against the examples in the notes. They have had less checking.
 
 ## Where the answers differ from the originals
 
@@ -69,6 +69,8 @@ Mistakes put right:
 | polycone | The area of each face was half what it should be |
 | unit | Wrong values for the hand, pennyweight, neutron mass, square degree, light year, parsec, BTU and newton metre |
 | 234 | Solves every quartic. The original could give up on some |
+
+helix gives Marv's ring and adds a second one. Marv's ring is narrower than the finished flight, so the metal has to stretch across its width. The second is full width, with a wedge cut out.
 
 Same idea, worked more exactly: bucket, buoy, dipstick and rattle use exact formulas or finer steps. mtaper and sinebar round the stack of blocks to the nearest size instead of rounding down.
 

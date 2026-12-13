@@ -28,7 +28,7 @@ The trigonometric series from the US Naval Observatory's *Almanac for Computers,
 | Day | 21 | `d` |
 | Month | June<br>*choices: January (`1`), February (`2`), March (`3`), April (`4`), May (`5`), June (`6`), July (`7`), August (`8`), September (`9`), October (`10`), November (`11`), December (`12`)* | `m` |
 | Year | 2026 | `y` |
-| Universal time, in hours *(not always shown)* | 20.52 hr | `ut` |
+| Universal time, in hours *(not always shown)* | 12 hr | `ut` |
 | Latitude, longitude (west +), time offsets | data in `SUN.DAT` | `data` |
 
 ## Example

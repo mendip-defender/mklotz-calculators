@@ -18,7 +18,7 @@ APP = "Marv Klotz's Workshop Calculators"
 LINE, RED, BLUE, PALE = "#d5dbe1", "#b42318", "#1b64be", "#f5f7f9"
 MOST_ROWS = 3000                                                     # longest table shown in the window
 
-ABOUT = """These 133 calculators are Python versions of the DOS programs that Marvin W. Klotz wrote for home machinists and gave away for many years.
+ABOUT = """These 134 calculators are Python versions of the DOS programs that Marvin W. Klotz wrote for home machinists and gave away for many years.
 
 The programs, and the notes shown under Help, are Marv's work. Their collection was preserved by Andy Goulden at github.com/andygoulden/mklotzpy, with Marv's permission to convert and share it.
 
