@@ -39,7 +39,7 @@ The Windows program is not kept in the repository itself. To build it, for examp
 
 ## Marv's originals
 
-Marv gave these programs away on his website, myvirtualnetwork.com/mklotz, which no longer shows them. The copies in [archived_utilities](archived_utilities) were collected by Andy Goulden while the site was up. [archive_index.md](archived_utilities/archive_index.md) has Marv's own description of each one.
+Marv gave these programs away on his website, myvirtualnetwork.com/mklotz, which no longer shows them. The Wayback Machine has [a copy of the site from January 2024](https://web.archive.org/web/20240116135236/http://myvirtualnetwork.com/mklotz/), including programs that other people sent to Marv, which are not in this collection. The copies in [archived_utilities](archived_utilities) were collected by Andy Goulden while the site was up. [archive_index.md](archived_utilities/archive_index.md) has Marv's own description of each one.
 
 The `.EXE` files are DOS programs and will not run directly on a modern PC. To use them, install [DOSBox](https://www.dosbox.com/) and open one with it, for example `dosbox 3WIRE.EXE`. Each has its C source beside it, and most have a `.TXT` file of notes.
 
