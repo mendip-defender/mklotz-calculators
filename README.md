@@ -26,13 +26,13 @@ The exe is not signed, so Windows may show a "Windows protected your PC" message
 | `mklotz` | Code the calculators share: inputs and results, drawings, the window |
 | `tests` | `python tests/test_calculators.py` |
 | `archived_utilities` | The original DOS and Windows programs, source and notes |
-| `tools` | `build_exe.py` makes the exe, `make_docs.py` refreshes the pages and diagrams, `make_icon.py` draws the icon |
+| `tools` | `build_exe.py` makes the exe, `make_docs.py` refreshes the pages and diagrams, `make_icon.py` draws the icon, `try_exe.ps1` checks that the exe opens |
 
 Each page keeps the author's own text under "Original notes". Where there was no text file, the page was written from the program itself. Two folders in the home shop group, `data` and `hints`, hold reference pages only. So does `gcode` in the submitted group.
 
 The calculators use each `.DAT` file as their starting data. In the window, you can edit the data, open a file of your own, or save your version.
 
-The Windows program is not kept in the repository itself. To build it, for example after a change:
+The Windows program is not kept in the repository itself. [A GitHub Action](.github/workflows/windows.yml) tests the calculators and builds it after every change, and publishes it as a release when a version tag such as `v1.2` is pushed. The text of the release comes from [release_notes.md](.github/release_notes.md). To build it on your own PC:
 
     python -m pip install pyinstaller
     python tools/build_exe.py
